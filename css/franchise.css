@@ -1,0 +1,375 @@
+/* Franchise Page Styles */
+
+.franchise-hero {
+    margin-top: 80px;
+    padding: 6rem 0;
+    background: linear-gradient(135deg, var(--gold-brown), var(--gold-primary));
+    text-align: center;
+}
+
+.franchise-hero h1 {
+    font-size: 3.5rem;
+    color: var(--bg-dark);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.franchise-hero p {
+    font-size: 1.3rem;
+    color: var(--bg-dark);
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Why Partner Section */
+.why-partner-section {
+    padding: 6rem 0;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+}
+
+.benefit-card {
+    background-color: var(--brown-dark);
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold-primary);
+    box-shadow: 0 15px 40px rgba(242, 187, 48, 0.25);
+}
+
+.benefit-icon {
+    font-size: 3rem;
+    color: var(--gold-primary);
+    margin-bottom: 1.5rem;
+}
+
+.benefit-card h3 {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.benefit-card p {
+    color: var(--gray-neutral);
+    line-height: 1.7;
+}
+
+/* Process Section */
+.process-section {
+    padding: 6rem 0;
+    background-color: var(--brown-dark);
+}
+
+.process-timeline {
+    max-width: 1000px;
+    margin: 3rem auto 0;
+    position: relative;
+}
+
+.process-step {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(128, 87, 25, 0.2);
+}
+
+.process-step:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.step-number {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--gold-primary), var(--gold-brown));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--bg-dark);
+    flex-shrink: 0;
+}
+
+.step-content h3 {
+    font-size: 1.8rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.step-content p {
+    color: var(--gray-neutral);
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+/* Investment Section */
+.investment-section {
+    padding: 6rem 0;
+}
+
+.investment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.investment-card {
+    background-color: var(--brown-dark);
+    padding: 2.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+    transition: all 0.3s ease;
+}
+
+.investment-card:hover {
+    border-color: var(--gold-primary);
+    transform: translateY(-5px);
+}
+
+.investment-card i {
+    font-size: 2.5rem;
+    color: var(--gold-primary);
+    margin-bottom: 1.5rem;
+}
+
+.investment-card h3 {
+    font-size: 1.4rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.investment-card p {
+    color: var(--gray-neutral);
+    line-height: 1.7;
+}
+
+/* Success Stories Section */
+.success-section {
+    padding: 6rem 0;
+    background-color: var(--brown-dark);
+}
+
+.success-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.success-card {
+    background-color: var(--bg-dark);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+    transition: all 0.3s ease;
+}
+
+.success-card:hover {
+    border-color: var(--gold-primary);
+    box-shadow: 0 15px 40px rgba(242, 187, 48, 0.25);
+}
+
+.success-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.success-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.success-card:hover .success-image img {
+    transform: scale(1.1);
+}
+
+.success-content {
+    padding: 2.5rem;
+}
+
+.success-content h3 {
+    font-size: 1.8rem;
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+}
+
+.success-location {
+    color: var(--gold-primary);
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.success-content p {
+    color: var(--gray-neutral);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.success-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(128, 87, 25, 0.2);
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 1.8rem;
+    color: var(--gold-primary);
+    font-weight: 700;
+    display: block;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--gray-neutral);
+}
+
+/* Application Form Section */
+.application-section {
+    padding: 6rem 0;
+}
+
+.application-form {
+    max-width: 800px;
+    margin: 3rem auto 0;
+    background-color: var(--brown-dark);
+    padding: 3rem;
+    border-radius: 12px;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+}
+
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid rgba(128, 87, 25, 0.3);
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--gold-primary);
+    box-shadow: 0 0 0 3px rgba(242, 187, 48, 0.1);
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, var(--gold-primary), var(--gold-brown));
+    color: var(--bg-dark);
+    padding: 1.2rem 3rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(242, 187, 48, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .franchise-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-step {
+        grid-template-columns: 60px 1fr;
+        gap: 1.5rem;
+    }
+
+    .step-number {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .success-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .application-form {
+        padding: 2rem;
+    }
+}

@@ -1,0 +1,368 @@
+/* About Page Specific Styles */
+
+.about-hero {
+    margin-top: 80px;
+    padding: 5rem 0;
+    background: linear-gradient(135deg, var(--brown-dark), var(--bg-dark));
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: var(--gold-primary);
+}
+
+.about-hero p {
+    font-size: 1.3rem;
+    color: var(--text-light);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Story Section */
+.story-section {
+    padding: 6rem 0;
+    background-color: var(--brown-dark);
+}
+
+.story-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.story-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--gold-primary);
+}
+
+.story-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+}
+
+.story-image {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Values Section */
+.values-section {
+    padding: 6rem 0;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+}
+
+.value-card {
+    background-color: var(--brown-dark);
+    padding: 3rem 2.5rem;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold-primary);
+    box-shadow: 0 15px 40px rgba(242, 187, 48, 0.25);
+}
+
+.value-icon {
+    font-size: 3.5rem;
+    color: var(--gold-primary);
+    margin-bottom: 1.5rem;
+}
+
+.value-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+.value-card p {
+    color: var(--gray-neutral);
+    line-height: 1.7;
+}
+
+/* Team Section */
+.team-section {
+    padding: 6rem 0;
+    background-color: var(--brown-dark);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.team-card {
+    background-color: var(--bg-dark);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(242, 187, 48, 0.25);
+    border-color: var(--gold-primary);
+}
+
+.team-image {
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-image img {
+    transform: scale(1.1);
+}
+
+.team-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: var(--gold-primary);
+    color: var(--bg-dark);
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.team-info {
+    padding: 2rem;
+    text-align: center;
+}
+
+.team-info h3 {
+    font-size: 1.6rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.team-info p {
+    color: var(--gray-neutral);
+    line-height: 1.7;
+}
+
+/* Ambience Section */
+.ambience-section {
+    padding: 6rem 0;
+}
+
+.ambience-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+.ambience-intro p {
+    font-size: 1.2rem;
+    color: var(--gray-neutral);
+    line-height: 1.8;
+}
+
+.ambience-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.gallery-item {
+    border-radius: 12px;
+    overflow: hidden;
+    height: 300px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(242, 187, 48, 0.3);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.2);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(14, 14, 13, 0.9), transparent);
+    color: var(--text-light);
+    padding: 2rem 1.5rem 1.5rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.ambience-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.ambience-feature {
+    background-color: var(--brown-dark);
+    padding: 2.5rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid rgba(128, 87, 25, 0.2);
+    transition: all 0.3s ease;
+}
+
+.ambience-feature:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-primary);
+}
+
+.ambience-feature i {
+    font-size: 3rem;
+    color: var(--gold-primary);
+    margin-bottom: 1.5rem;
+}
+
+.ambience-feature h3 {
+    font-size: 1.4rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.ambience-feature p {
+    color: var(--gray-neutral);
+    line-height: 1.7;
+}
+
+/* Testimonial Section */
+.testimonial-section {
+    padding: 6rem 0;
+    background-color: var(--brown-dark);
+}
+
+.testimonial-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--bg-dark);
+    padding: 4rem 3rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid rgba(128, 87, 25, 0.3);
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 4rem;
+    color: var(--gold-primary);
+    opacity: 0.3;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+}
+
+.testimonial-text {
+    font-size: 1.3rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.testimonial-author {
+    font-size: 1.1rem;
+    color: var(--gold-primary);
+    font-weight: 600;
+}
+
+/* CTA Section */
+.about-cta {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, var(--gold-brown), var(--gold-primary));
+    text-align: center;
+}
+
+.about-cta h2 {
+    font-size: 2.5rem;
+    color: var(--bg-dark);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.about-cta p {
+    font-size: 1.2rem;
+    color: var(--bg-dark);
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .story-content {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ambience-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card {
+        padding: 3rem 2rem;
+    }
+
+    .testimonial-text {
+        font-size: 1.1rem;
+    }
+}
